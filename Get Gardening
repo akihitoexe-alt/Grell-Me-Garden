@@ -1,0 +1,7 @@
+cd "C:\Nepos\Antigravity\Garden Project"
+git init
+git branch -M main
+git add index.html styles.css game.js README.md
+git commit -m "Add Grell-me Garden prototype"
+git remote add origin https://github.com/YOUR-akihitoexe-alt/grell-me-garden.git
+git push -u origin main
